@@ -1,0 +1,273 @@
+
+/* RESET DASAR */
+/* SCROLL HALUS */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f6ff;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #123c69;
+    padding: 20px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+nav h2 {
+    color: white;
+    font-size: 25px;
+}
+
+/* MENU */
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* HOVER MENU */
+.menu a:hover {
+    color: #0772ec;
+}
+
+/* TOMBOL HAMBURGER */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 130px 20px;
+    background-color: #fafafa;
+    min-height: 400px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #123c69;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.hero h1:hover {
+    transform: scale(1.05);
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f0f6ff;
+}
+
+.about h2 {
+    font-size: 30px;
+    color: #123c69;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 17px;
+    color: #333;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: auto;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #123c69;
+    margin-bottom: 20px;
+}
+
+/* SKILL */
+.skill {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+}
+
+.skill h2 {
+    font-size: 30px;
+    color: #123c69;
+    margin-bottom: 30px;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.skill-list div {
+    background-color: #123c69;
+    color: white;
+    padding: 20px;
+    border: 4px dashed #7fb3ff;
+    margin: 10px;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-list div:hover {
+    transform: translateY(-8px);
+    border-color: #60ef23;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f0f6ff;
+}
+
+.contact h2 {
+    font-size: 30px;
+    color: #123c69;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.contact a {
+    display: inline-block;
+    background-color: #123c69;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background-color: #0772ec;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 2px solid #7fb3ff;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: #7fb3ff;
+    color: #123c69;
+    transform: translateY(-4px);
+}
+
+footer p {
+    font-size: 14px;
+    color: #c9d8ee;
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .menu a {
+        margin: 0;
+        padding: 12px 0;
+        font-size: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .skill-list {
+        flex-direction: column;
+    }
+}
